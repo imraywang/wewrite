@@ -23,7 +23,7 @@ wechat:
 # │ openrouter      │ https://openrouter.ai/settings/keys            │ 多模型代理         │
 # │ replicate       │ https://replicate.com/account/api-tokens       │ 开源模型丰富       │
 # │ sub2api          │ 自建 Sub2API 服务                              │ OpenAI 兼容聚合层  │
-# │ atlascloud      │ https://www.atlascloud.ai/console/api-keys     │ 多模型 Media API   │
+# │ atlascloud      │ https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=wewrite     │ 多模型 Media API   │
 # └─────────────────┴────────────────────────────────────────────────┴────────────────────┘
 #
 # 支持两种配置方式：
